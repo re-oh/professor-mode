@@ -1,0 +1,9 @@
+node_modules/
+.env
+generated/
+public/generated/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

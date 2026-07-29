@@ -1,0 +1,4 @@
+interface:
+  display_name: "Professor Mode"
+  short_description: "Turn source material into a rigorous lecture video"
+  default_prompt: "Use $professor-mode to turn this material into a dense 45-minute lecture video I can take notes on."

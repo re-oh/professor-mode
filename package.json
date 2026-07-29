@@ -1,0 +1,38 @@
+{
+  "name": "professor-mode",
+  "version": "0.1.0",
+  "description": "Turn source material into rigorous, source-grounded lecture videos.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "professor": "bun run src/cli.ts",
+    "doctor": "bun run src/cli.ts doctor",
+    "demo": "bun run src/cli.ts demo",
+    "studio": "remotion studio src/remotion/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.501",
+    "katex": "0.18.1",
+    "openai": "7.1.0",
+    "pdfjs-dist": "6.2.108",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "remotion": "4.0.501",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/katex": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "prettier": "3.9.6",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
